@@ -1,0 +1,6 @@
+{
+  "name": "logic-review",
+  "version": "1.0.0",
+  "description": "Multi-agent review for logic errors (P1-P3 only): repo reconnaissance, 10 lens-based reviewer agents (max. 5 in parallel), then 3 independent validator agents with majority vote.",
+  "keywords": ["code-review", "logic-errors", "bugs", "multi-agent", "validation"]
+}

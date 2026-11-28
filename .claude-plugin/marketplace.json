@@ -1,0 +1,17 @@
+{
+  "name": "logic-review-local",
+  "owner": {
+    "name": "local"
+  },
+  "metadata": {
+    "description": "Local marketplace for the logic-review plugin."
+  },
+  "plugins": [
+    {
+      "name": "logic-review",
+      "source": "./plugins/logic-review",
+      "description": "Multi-agent review for logic errors (P1-P3 only): repo reconnaissance, 10 lens-based reviewer agents (max. 5 in parallel), then 3 independent validator agents with majority vote.",
+      "version": "1.0.0"
+    }
+  ]
+}
